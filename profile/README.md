@@ -2,13 +2,13 @@
   <img alt="Lux High Precision Audio" src="images/banner.png">
 </p>
 
-LuxHPA brings the music of Lyrion Music Server or Roon to your DACs, with the conversion and the
+Lux High Precision Audio brings the music of Lyrion Music Server or Roon to your DACs, with the conversion and the
 correction you choose for each player.
 
 ### [Download, install and user guide → luxhpa.github.io](https://luxhpa.github.io)
 
 <p align="center">
-  <img alt="The signal chain: music server, LuxDSP, LuxPlayer and LuxDroid, DACs" src="images/signal-chain.svg">
+  <img alt="Signal path: the music server, LMS or Roon, feeds LuxDSP, which runs sox_ng2 on the CPU or on a GPU with Vulkan and sends the stream to LuxPlayer and LuxDroid, each playing on its DAC" src="images/signal-path.png">
 </p>
 
 ## Repositories
@@ -23,6 +23,7 @@ correction you choose for each player.
 | [luxapi](https://github.com/LuxHPA/luxapi) | The types of the LuxDSP HTTP API |
 | [luxslimproto](https://github.com/LuxHPA/luxslimproto) | The SlimProto codec |
 | [luxroonbroker](https://github.com/LuxHPA/luxroonbroker) | The client of the internal protocol of the Roon Core |
+| [luxdesign](https://github.com/LuxHPA/luxdesign) | The design system: tokens, fonts, icons and the brand mark |
 
 ## License
 

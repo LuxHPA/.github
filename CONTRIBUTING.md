@@ -1,6 +1,6 @@
-# Contributing to LuxHPA
+# Contributing to Lux
 
-LuxHPA is a set of repositories that build together. This guide applies to all of them.
+Lux High Precision Audio is a set of repositories that build together. This guide applies to all of them.
 
 ## Clones side by side
 
@@ -75,5 +75,5 @@ happened, with the versions of the components and the platform. Attach:
 
 ## License
 
-LuxHPA is released under the GNU General Public License, version 3 or later. By contributing you
+Lux is released under the GNU General Public License, version 3 or later. By contributing you
 agree that your contribution is released under the same license.
